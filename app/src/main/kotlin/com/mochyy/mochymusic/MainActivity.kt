@@ -1126,6 +1126,9 @@ class MainActivity : ComponentActivity() {
                                                 },
                                                 actions = {
                                                     if (showHistoryButton) {
+                                                        androidx.compose.material3.TextButton(onClick = { navController.navigate("ai_chat") }) {
+                                                            Text("ИИ")
+                                                        }
                                                         IconButton(onClick = { navController.navigate("history") }) {
                                                             if (profilePicStr.isNotEmpty()) {
                                                                 coil3.compose.AsyncImage(
