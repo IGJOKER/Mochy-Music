@@ -35,6 +35,13 @@ sealed class Screens(
         route = "library"
     )
 
+    object Ai : Screens(
+        titleId = R.string.ai_chat_tab,
+        iconIdInactive = R.drawable.sparks,
+        iconIdActive = R.drawable.sparks,
+        route = "ai_chat"
+    )
+
     object Settings : Screens(
         titleId = R.string.settings,
         iconIdInactive = R.drawable.nav_mochy_outline,
@@ -43,7 +50,7 @@ sealed class Screens(
     )
 
     companion object {
-        val MainScreens = listOf(Home, Search, Library, Settings)
+        val MainScreens = listOf(Home, Search, Library, Ai, Settings)
     }
 }
 
