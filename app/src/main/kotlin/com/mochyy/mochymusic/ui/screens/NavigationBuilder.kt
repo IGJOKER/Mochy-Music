@@ -419,6 +419,8 @@ fun NavGraphBuilder.navigationBuilder(
     activity: Activity,
     snackbarHostState: SnackbarHostState
 ) {
+    composable("ai_chat") { AiChatScreen() }
+
     composable(
         route = Screens.Home.route,
         // opening a cover, home sinks back and dims while the card grows toward you then comes forward again on the way back in step with the card so a back swipe scrubs both
