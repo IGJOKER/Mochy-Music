@@ -428,6 +428,16 @@ fun ProfileQuickPopupHost(controller: ProfileQuickPopupController) {
                     },
                 )
 
+                PopupActionRow(
+                    iconRes = R.drawable.connect_people,
+                    label = "ИИ чат",
+                    enabled = switchingId == null && !controller.isClosing,
+                    onClick = {
+                        controller.dismiss()
+                        navController.navigate("ai_chat")
+                    },
+                )
+
                 // Local profile switcher group card matching the concept
                 if (otherProfiles.isNotEmpty()) {
                     Column(
